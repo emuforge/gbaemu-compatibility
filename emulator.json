@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "id": "gbaemu",
+  "system": "gba",
+  "system_name": "Game Boy Advance",
+  "about": "A Game Boy Advance emulator in Rust.",
+  "source": "emuforge/gbaemu",
+  "docs": "/gbaemu/",
+  "media": "/gbaemu-compatibility/"
+}
